@@ -1,0 +1,8 @@
+{
+  "name": "Nawaf Chat",
+  "description": "An advanced AI chat application for smart conversations, coding assistance, and creative writing in Arabic and English.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
